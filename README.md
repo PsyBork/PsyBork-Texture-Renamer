@@ -6,7 +6,7 @@ Windows program that renames batches of Second Life textures by **colour order**
 
 ## Download
 
-**[⬇ Download the latest version](https://github.com/PsyBork/texture-renamer/releases/latest/download/PsyBork_Texture_Renamer.zip)**
+**[⬇ Download the latest version](https://github.com/PsyBork/texture-renamer/releases/latest/download/PsyBork_Texture_Renamer.rar)**
 
 Older versions and notes: [Releases](https://github.com/PsyBork/texture-renamer/releases)
 
@@ -53,7 +53,7 @@ Your original files are never changed.
 
 Programa para Windows que renomeia lotes de texturas do Second Life pela **ordem de cores**, mantendo a estrutura de pastas. **Incluso na compra do PsyBork - HUD System.**
 
-**[⬇ Baixar a versão mais recente](https://github.com/PsyBork/texture-renamer/releases/latest/download/PsyBork_Texture_Renamer.zip)**
+**[⬇ Baixar a versão mais recente](https://github.com/PsyBork/texture-renamer/releases/latest/download/PsyBork_Texture_Renamer.rar)**
 
 **Ativação:** copie o MACHINE ID no programa, toque no prim **SerialGen** no Second Life e cole quando pedir. Depois cole no programa a linha de licença que você receber e clique em **Activate**. A licença funciona em um PC só.
 
