@@ -8,7 +8,8 @@ Windows program that renames batches of Second Life textures by **colour order**
 
 **[⬇ Download the latest version](https://github.com/PsyBork/PsyBork-Texture-Renamer/releases/latest/download/PsyBork_Texture_Renamer.rar)**
 
-Older versions and notes: [Releases](https://github.com/PsyBork/texture-renamer/releases)
+Older versions and notes: [Releases](https://github.com/PsyBork/PsyBork-Texture-Renamer/releases)
+
 
 Requirements: Windows 10 or 11. Nothing else to install.
 
